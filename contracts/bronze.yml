@@ -1,0 +1,74 @@
+dataset: accidentalidad_en_barranquilla
+fuente:
+  url: https://www.datos.gov.co/resource/yb9r-2dsi.json
+  paginacion: 1000
+grano: una fila por accidente
+formato: jsonl
+
+columnas:
+  - nombre: fecha_accidente
+    tipo_origen: string
+    tipo_destino: date
+    formato: "YYYY-MM-DDTHH:mm:ss.SSS"
+    obligatorio: true
+    
+  - nombre: hora_accidente
+    tipo_origen: string
+    tipo_destino: time
+    formato: "hh:mm:ss:am|pm"
+    obligatorio: true
+
+  - nombre: gravedad_accidente
+    tipo_origen: string
+    tipo_destino: string
+    obligatorio: true
+
+  - nombre: clase_accidente
+    tipo_origen: string
+    tipo_destino: string
+    obligatorio: true
+
+  - nombre: sitio_exacto_accidente
+    tipo_origen: string
+    tipo_destino: string
+    obligatorio: true
+
+  - nombre: cant_heridos_en_sitio_accidente
+    tipo_origen: string
+    tipo_destino: integer
+    obligatorio: false
+  
+  - nombre: cant_muertos_en_sitio_accidente
+    tipo_origen: string
+    tipo_destino: integer
+    obligatorio: false
+
+  - nombre: cantidad_accidentes
+    tipo_origen: string
+    tipo_destino: integer
+    obligatorio: true
+
+  - nombre: a_o_accidente
+    tipo_origen: string
+    tipo_destino: integer
+    obligatorio: true
+
+  - nombre: mes_accidente
+    tipo_origen: string
+    tipo_destino: string
+    obligatorio: true
+
+  - nombre: dia_accidente
+    tipo_origen: string
+    tipo_destino: string
+    obligatorio: true
+
+metadatos: 
+  - _ingest_date
+  - _source_url
+  - _page
+
+reglas: 
+  columnas_extra: fallar
+  columnas_faltantes: fallar
+  conteo_debe_igualar_api: true

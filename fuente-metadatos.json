@@ -1,0 +1,663 @@
+{
+    "id": "y628-5q9a",
+    "name": "Accidentalidad en Barranquilla victimas",
+    "assetType": "dataset",
+    "attribution": "Alcald\u00c3\u00ada Distrital de Barranquilla, Atl\u00c3\u00a1ntico",
+    "attributionLink": "https://www.datos.gov.co/d/y628-5q9a",
+    "averageRating": 0,
+    "category": "Transporte",
+    "createdAt": 1534179980,
+    "description": "Contiene informaci\u00c3\u00b3n sobre las victimas reportadas en accidentes ocurridos en el distrito de Barranquilla seg\u00c3\u00ban los informes policiales de accidentes de tr\u00c3\u00a1nsito (IPAT). La informaci\u00c3\u00b3n de la vigencia actual es preliminar y est\u00c3\u00a1 sujeta a cambios.",
+    "diciBackend": false,
+    "displayType": "table",
+    "downloadCount": 4467,
+    "hideFromCatalog": false,
+    "hideFromDataJson": false,
+    "licenseId": "CC_40_BY_SA",
+    "locale": "en_US",
+    "locked": false,
+    "newBackend": true,
+    "numberOfComments": 0,
+    "oid": 40444516,
+    "provenance": "official",
+    "publicationAppendEnabled": false,
+    "publicationDate": 1708987610,
+    "publicationGroup": 15448296,
+    "publicationStage": "published",
+    "rowsUpdatedAt": 1792513596,
+    "rowsUpdatedBy": "6ar2-ee2d",
+    "tableId": 19465738,
+    "totalTimesRated": 0,
+    "viewCount": 18229,
+    "viewLastModified": 1792513587,
+    "viewType": "tabular",
+    "approvals": [
+        {
+            "reviewedAt": 1540570347,
+            "reviewedAutomatically": true,
+            "state": "approved",
+            "submissionId": 6191788,
+            "submissionObject": "public_audience_request",
+            "submissionOutcome": "change_audience",
+            "submittedAt": 1540570347,
+            "targetAudience": "public",
+            "workflowId": 2188,
+            "submissionDetails": {
+                "permissionType": "READ"
+            },
+            "submissionOutcomeApplication": {
+                "failureCount": 0,
+                "status": "success"
+            },
+            "submitter": {
+                "id": "6ar2-ee2d",
+                "displayName": "AlcaldiaBarranquilla"
+            }
+        }
+    ],
+    "clientContext": {
+        "clientContextVariables": [],
+        "inheritedVariables": {}
+    },
+    "columns": [
+        {
+            "id": 590017225,
+            "name": "Fecha_Accidente",
+            "dataTypeName": "calendar_date",
+            "description": "",
+            "fieldName": "fecha_accidente",
+            "position": 1,
+            "renderTypeName": "calendar_date",
+            "tableColumnId": 151603832,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "2026-09-30T00:00:00.000",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "2022-05-02T00:00:00.000",
+                        "count": "36"
+                    },
+                    {
+                        "item": "2022-10-10T00:00:00.000",
+                        "count": "32"
+                    },
+                    {
+                        "item": "2023-02-08T00:00:00.000",
+                        "count": "31"
+                    },
+                    {
+                        "item": "2025-12-20T00:00:00.000",
+                        "count": "30"
+                    },
+                    {
+                        "item": "2022-02-28T00:00:00.000",
+                        "count": "27"
+                    },
+                    {
+                        "item": "2019-12-16T00:00:00.000",
+                        "count": "26"
+                    },
+                    {
+                        "item": "2023-02-06T00:00:00.000",
+                        "count": "24"
+                    },
+                    {
+                        "item": "2022-08-07T00:00:00.000",
+                        "count": "23"
+                    },
+                    {
+                        "item": "2025-11-04T00:00:00.000",
+                        "count": "22"
+                    },
+                    {
+                        "item": "2023-11-03T00:00:00.000",
+                        "count": "22"
+                    },
+                    {
+                        "item": "2023-02-20T00:00:00.000",
+                        "count": "22"
+                    },
+                    {
+                        "item": "2020-02-04T00:00:00.000",
+                        "count": "22"
+                    },
+                    {
+                        "item": "2019-03-18T00:00:00.000",
+                        "count": "22"
+                    },
+                    {
+                        "item": "2023-09-28T00:00:00.000",
+                        "count": "21"
+                    },
+                    {
+                        "item": "2018-12-03T00:00:00.000",
+                        "count": "21"
+                    },
+                    {
+                        "item": "2023-10-04T00:00:00.000",
+                        "count": "21"
+                    },
+                    {
+                        "item": "2024-04-01T00:00:00.000",
+                        "count": "21"
+                    },
+                    {
+                        "item": "2022-05-05T00:00:00.000",
+                        "count": "20"
+                    },
+                    {
+                        "item": "2020-07-07T00:00:00.000",
+                        "count": "20"
+                    },
+                    {
+                        "item": "2022-12-01T00:00:00.000",
+                        "count": "20"
+                    }
+                ],
+                "smallest": "2018-01-01T00:00:00.000",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {}
+        },
+        {
+            "id": 590017224,
+            "name": "DIRECCION ACCIDENTE",
+            "dataTypeName": "text",
+            "description": "",
+            "fieldName": "direccion_accidente",
+            "position": 2,
+            "renderTypeName": "text",
+            "tableColumnId": 144967927,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "VIA QUE CONDUCE VEREDA LAS NUBES AV 110",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "CL 110 CR 9G",
+                        "count": "52"
+                    },
+                    {
+                        "item": "CL 110 CR 6",
+                        "count": "36"
+                    },
+                    {
+                        "item": "AVENIDA CIRCUNVALAR CALLE 96",
+                        "count": "33"
+                    },
+                    {
+                        "item": "CALLE 110 CARRERA 43",
+                        "count": "33"
+                    },
+                    {
+                        "item": "CALLE 110 CARRERA 9G",
+                        "count": "32"
+                    },
+                    {
+                        "item": "CL 110 CR 43",
+                        "count": "31"
+                    },
+                    {
+                        "item": "CALLE 110 CARRERA 6",
+                        "count": "30"
+                    },
+                    {
+                        "item": "CALLE 56 CARRERA 10",
+                        "count": "26"
+                    },
+                    {
+                        "item": "CALLE 30 CRA 27",
+                        "count": "24"
+                    },
+                    {
+                        "item": "CALLE 110 CRA 9G",
+                        "count": "24"
+                    },
+                    {
+                        "item": "VIA 40 CL 85",
+                        "count": "24"
+                    },
+                    {
+                        "item": "CARRERA 43 CALLE 110",
+                        "count": "23"
+                    },
+                    {
+                        "item": "CL 31 CR 24",
+                        "count": "23"
+                    },
+                    {
+                        "item": "CALLE 30 CARRERA 8",
+                        "count": "22"
+                    },
+                    {
+                        "item": "CALLE 47 CARRERA 20",
+                        "count": "21"
+                    },
+                    {
+                        "item": "CALLE 84B CON CARRERA 40A",
+                        "count": "20"
+                    },
+                    {
+                        "item": "CALLE 31 CARRERA 24",
+                        "count": "20"
+                    },
+                    {
+                        "item": "VIA 40 CALLE 66",
+                        "count": "19"
+                    },
+                    {
+                        "item": "CALLE 45 CARRERA 11 SUR",
+                        "count": "19"
+                    },
+                    {
+                        "item": "CL 30 CR 4",
+                        "count": "18"
+                    }
+                ],
+                "smallest": "15 SUR CL 110",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {}
+        },
+        {
+            "id": 590017218,
+            "name": "CONDICION_VICTIMA",
+            "dataTypeName": "text",
+            "description": "",
+            "fieldName": "condicion_victima",
+            "position": 3,
+            "renderTypeName": "text",
+            "tableColumnId": 68314462,
+            "width": 304,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "Peaton",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "Motociclista",
+                        "count": "8027"
+                    },
+                    {
+                        "item": "Acompa\u00c3\u00b1ante",
+                        "count": "3660"
+                    },
+                    {
+                        "item": "Pasajero",
+                        "count": "3323"
+                    },
+                    {
+                        "item": "Conductor",
+                        "count": "2085"
+                    },
+                    {
+                        "item": "Peaton",
+                        "count": "1964"
+                    },
+                    {
+                        "item": "Ciclista",
+                        "count": "590"
+                    },
+                    {
+                        "item": "No reporto",
+                        "count": "14"
+                    },
+                    {
+                        "item": "Menor de edad",
+                        "count": "3"
+                    }
+                ],
+                "smallest": "Acompa\u00c3\u00b1ante",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {}
+        },
+        {
+            "id": 590017219,
+            "name": "GRAVEDAD_ACCIDENTE",
+            "dataTypeName": "text",
+            "description": "",
+            "fieldName": "gravedad_accidente",
+            "position": 4,
+            "renderTypeName": "text",
+            "tableColumnId": 68314463,
+            "width": 316,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "muerto",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "herido",
+                        "count": "19295"
+                    },
+                    {
+                        "item": "muerto",
+                        "count": "371"
+                    }
+                ],
+                "smallest": "herido",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {}
+        },
+        {
+            "id": 590017220,
+            "name": "CLASE_ACCIDENTE",
+            "dataTypeName": "text",
+            "description": "",
+            "fieldName": "clase_accidente",
+            "position": 5,
+            "renderTypeName": "text",
+            "tableColumnId": 68314464,
+            "width": 280,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "Volcamiento",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "Choque",
+                        "count": "16780"
+                    },
+                    {
+                        "item": "Atropello",
+                        "count": "2276"
+                    },
+                    {
+                        "item": "Caida Ocupante",
+                        "count": "259"
+                    },
+                    {
+                        "item": "Volcamiento",
+                        "count": "219"
+                    },
+                    {
+                        "item": "Otro",
+                        "count": "130"
+                    },
+                    {
+                        "item": "Incendio",
+                        "count": "2"
+                    }
+                ],
+                "smallest": "Atropello",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {}
+        },
+        {
+            "id": 590017221,
+            "name": "SEXO_VICTIMA",
+            "dataTypeName": "text",
+            "description": "",
+            "fieldName": "sexo_victima",
+            "position": 6,
+            "renderTypeName": "text",
+            "tableColumnId": 68314467,
+            "width": 244,
+            "cachedContents": {
+                "non_null": "19603",
+                "largest": "M",
+                "null": "63",
+                "top": [
+                    {
+                        "item": "M",
+                        "count": "14701"
+                    },
+                    {
+                        "item": "F",
+                        "count": "4902"
+                    }
+                ],
+                "smallest": "F",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {}
+        },
+        {
+            "id": 590017222,
+            "name": "EDAD_VICTIMA",
+            "dataTypeName": "number",
+            "description": "",
+            "fieldName": "edad_victima",
+            "position": 7,
+            "renderTypeName": "number",
+            "tableColumnId": 68314468,
+            "width": 244,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "2027.0",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "24.0",
+                        "count": "736"
+                    },
+                    {
+                        "item": "25.0",
+                        "count": "697"
+                    },
+                    {
+                        "item": "22.0",
+                        "count": "694"
+                    },
+                    {
+                        "item": "26.0",
+                        "count": "690"
+                    },
+                    {
+                        "item": "23.0",
+                        "count": "688"
+                    },
+                    {
+                        "item": "28.0",
+                        "count": "667"
+                    },
+                    {
+                        "item": "21.0",
+                        "count": "639"
+                    },
+                    {
+                        "item": "29.0",
+                        "count": "630"
+                    },
+                    {
+                        "item": "27.0",
+                        "count": "626"
+                    },
+                    {
+                        "item": "31.0",
+                        "count": "611"
+                    },
+                    {
+                        "item": "32.0",
+                        "count": "596"
+                    },
+                    {
+                        "item": "30.0",
+                        "count": "560"
+                    },
+                    {
+                        "item": "34.0",
+                        "count": "542"
+                    },
+                    {
+                        "item": "33.0",
+                        "count": "535"
+                    },
+                    {
+                        "item": "20.0",
+                        "count": "526"
+                    },
+                    {
+                        "item": "36.0",
+                        "count": "492"
+                    },
+                    {
+                        "item": "35.0",
+                        "count": "462"
+                    },
+                    {
+                        "item": "39.0",
+                        "count": "460"
+                    },
+                    {
+                        "item": "38.0",
+                        "count": "436"
+                    },
+                    {
+                        "item": "40.0",
+                        "count": "419"
+                    }
+                ],
+                "smallest": "0.0",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {
+                "decimalSeparator": ".",
+                "groupSeparator": ","
+            }
+        },
+        {
+            "id": 590017223,
+            "name": "CANTIDAD_VICTIMAS",
+            "dataTypeName": "number",
+            "description": "",
+            "fieldName": "cantidad_victimas",
+            "position": 8,
+            "renderTypeName": "number",
+            "tableColumnId": 68314469,
+            "width": 304,
+            "cachedContents": {
+                "non_null": "19666",
+                "largest": "7.0",
+                "null": "0",
+                "top": [
+                    {
+                        "item": "1.0",
+                        "count": "19480"
+                    },
+                    {
+                        "item": "2.0",
+                        "count": "165"
+                    },
+                    {
+                        "item": "3.0",
+                        "count": "10"
+                    },
+                    {
+                        "item": "4.0",
+                        "count": "5"
+                    },
+                    {
+                        "item": "6.0",
+                        "count": "3"
+                    },
+                    {
+                        "item": "5.0",
+                        "count": "2"
+                    },
+                    {
+                        "item": "7.0",
+                        "count": "1"
+                    }
+                ],
+                "smallest": "1.0",
+                "count": "19666",
+                "cardinality": "19666"
+            },
+            "format": {
+                "decimalSeparator": ".",
+                "groupSeparator": ","
+            }
+        }
+    ],
+    "grants": [
+        {
+            "inherited": false,
+            "type": "viewer",
+            "flags": [
+                "public"
+            ]
+        }
+    ],
+    "license": {
+        "name": "Creative Commons Attribution | Share Alike 4.0 International",
+        "logoUrl": "images/licenses/cc30bysa.png",
+        "termsLink": "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    "metadata": {
+        "custom_fields": {
+            "Informaci\u00c3\u00b3n de la Entidad": {
+                "Municipio": "Barranquilla",
+                "Nombre de la Entidad": "Alcald\u00c3\u00ada Distrital de Barranquilla, Atl\u00c3\u00a1ntico",
+                "DIVIPOLA Municipio": "8001",
+                "Orden": "Territorial",
+                "Sector": "Planeaci\u00c3\u00b3n",
+                "\u00c3\udc81rea o dependencia": "Se",
+                "Departamento": "Atl\u00c3\u00a1ntico"
+            },
+            "Informaci\u00c3\u00b3n de Datos": {
+                "Cobertura Geogr\u00c3\u00a1fica": "Municipal",
+                "Idioma": "Espa\u00c3\u00b1ol",
+                "Frecuencia de Actualizaci\u00c3\u00b3n": "Anual"
+            }
+        },
+        "availableDisplayTypes": [
+            "table",
+            "fatrow",
+            "page"
+        ]
+    },
+    "owner": {
+        "id": "6ar2-ee2d",
+        "displayName": "AlcaldiaBarranquilla",
+        "profileImageUrlLarge": "/api/users/6ar2-ee2d/profile_images/LARGE",
+        "profileImageUrlMedium": "/api/users/6ar2-ee2d/profile_images/THUMB",
+        "profileImageUrlSmall": "/api/users/6ar2-ee2d/profile_images/TINY",
+        "screenName": "AlcaldiaBarranquilla",
+        "type": "interactive",
+        "flags": [
+            "acceptedEula",
+            "mayBeStoriesCoOwner"
+        ]
+    },
+    "query": {},
+    "rights": [
+        "read"
+    ],
+    "tableAuthor": {
+        "id": "6ar2-ee2d",
+        "displayName": "AlcaldiaBarranquilla",
+        "profileImageUrlLarge": "/api/users/6ar2-ee2d/profile_images/LARGE",
+        "profileImageUrlMedium": "/api/users/6ar2-ee2d/profile_images/THUMB",
+        "profileImageUrlSmall": "/api/users/6ar2-ee2d/profile_images/TINY",
+        "screenName": "AlcaldiaBarranquilla",
+        "type": "interactive",
+        "flags": [
+            "acceptedEula",
+            "mayBeStoriesCoOwner"
+        ]
+    },
+    "tags": [
+        "accidentalidad",
+        "accidente",
+        "barranquilla",
+        "victima"
+    ],
+    "flags": [
+        "default",
+        "ownerMayBeContacted",
+        "restorable",
+        "restorePossibleForType"
+    ]
+}
